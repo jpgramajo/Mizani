@@ -1,0 +1,49 @@
+# Xcode
+# -------------------
+# Build generated
+DerivedData/
+build/
+
+# Xcode specific
+*.xcworkspace
+*.xcuserdata
+*.xcuserstate
+*.xcodeproj/*.xcworkspace
+*.xcodeproj/project.xcworkspace
+*.xcodeproj/xcuserdata
+*.xcodeproj/*.mode1v3
+*.xcodeproj/*.mode2v3
+*.xcodeproj/*.perspectivev3
+*.xcodeproj/*.pbxuser
+*.xcodeproj/*.xccheckout
+*.xcodeproj/*.moved-aside
+*.xcodeproj/*.xcuserdatad
+
+# Swift Package Manager
+/.build
+
+# CocoaPods
+Pods/
+
+# Carthage
+Carthage/Build
+
+# Fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots
+fastlane/test_output
+
+# Personal settings
+*.xcuserstate
+
+# Other
+*.log
+*.tmp
+
+# Secrets (if any)
+*.key
+*.pem
+*.crt
+*.cer
+*.p12
